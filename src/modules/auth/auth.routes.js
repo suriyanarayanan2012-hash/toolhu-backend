@@ -49,7 +49,7 @@ router.post('/login', loginLimiter, async (req, res, next) => {
       maxAge: 60 * 60 * 1000,
       path: '/',
     });
-    res.json({ success: true, data: { email: user.sub, role: user.role } });
+    res.json({ success: true, data: { email: user.sub, role: user.role, token } });
   } catch (error) {
     next(error);
   }
