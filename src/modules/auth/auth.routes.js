@@ -45,7 +45,7 @@ router.post('/login', loginLimiter, async (req, res, next) => {
     res.cookie('dailytools_session', token, {
       httpOnly: true,
       secure: env.nodeEnv === 'production',
-      sameSite: 'strict',
+      sameSite: env.nodeEnv === 'production' ? 'none' : 'lax',
       maxAge: 60 * 60 * 1000,
       path: '/',
     });
@@ -59,7 +59,7 @@ router.post('/logout', (_req, res) =>
     .clearCookie('dailytools_session', {
       httpOnly: true,
       secure: env.nodeEnv === 'production',
-      sameSite: 'strict',
+      sameSite: env.nodeEnv === 'production' ? 'none' : 'lax',
       path: '/',
     })
     .json({ success: true, data: { loggedOut: true } }),
