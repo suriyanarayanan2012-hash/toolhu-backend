@@ -22,7 +22,12 @@ import ratesRoutes from './modules/rates/rates.routes.js';
 import { notFound, errorHandler } from './middleware/errorHandler.js';
 import mongoose from 'mongoose';
 import { requireDatabase } from './middleware/database.js';
-const allowedOrigins = new Set([env.frontendOrigin, env.adminOrigin]);
+const allowedOrigins = new Set([
+  env.frontendOrigin,
+  env.adminOrigin,
+  'https://toolhub-frontend-sigma.vercel.app',
+  'https://toolhub-adminpanel.vercel.app',
+]);
 const app = express();
 app.disable('x-powered-by');
 if (env.nodeEnv === 'production') app.set('trust proxy', 1);
