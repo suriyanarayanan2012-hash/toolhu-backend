@@ -3,13 +3,9 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import os from 'node:os';
 import crypto from 'node:crypto';
-import { createRequire } from 'node:module';
 import multer from 'multer';
 import sharp from 'sharp';
 import rateLimit from 'express-rate-limit';
-
-const require = createRequire(import.meta.url);
-const archiver = require('archiver');
 
 const router = Router();
 const TEMP_DIR = path.join(os.tmpdir(), 'dailytools-uploads');
@@ -191,6 +187,7 @@ router.post('/batch', upload.array('files', 20), async (req, res, next) => {
         'X-Original-Size, X-Output-Size, X-Processed-Count, Content-Disposition',
     });
 
+    const { default: archiver } = await import('archiver');
     const archive = archiver('zip', { zlib: { level: 6 } });
     archive.on('error', next);
     archive.pipe(res);
