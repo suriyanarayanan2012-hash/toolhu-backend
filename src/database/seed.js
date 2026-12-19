@@ -182,7 +182,13 @@ const starterArticles = [
       'Documents such as ID photos, certificates, and internal screenshots should ideally be compressed locally or cleaned up promptly. Browser-based Canvas processing handles quick resizing, format conversion, and target-KB tuning directly on your device, while batch ZIP downloads let you optimize dozens of assets together before publishing.',
       'As a quick workflow checklist before publishing images online or uploading applications: first verify required pixel dimensions (such as passport photo width and height), second pick JPG or WebP for photographs and PNG only for crisp graphics or transparency, and third compress down to 75–82% quality or your portal’s target KB threshold. Always inspect the zoomed-in preview to ensure facial details, stamped signatures, and text labels stay sharp and readable at final file size.',
     ].join('\n\n'),
-    relatedTools: ['image-compressor', 'image-resizer'],
+    relatedTools: [
+      'tnpsc-photo-signature-resizer',
+      'ssc-photo-resizer',
+      'passport-photo-resizer',
+      '20kb-signature-resizer',
+      'pan-card-photo-resizer',
+    ],
     status: 'published',
     publishedAt: new Date(),
     seo: {
@@ -350,7 +356,13 @@ const starterArticles = [
       'First verify the file extension (`.jpg` vs `.jpeg`—never rename a `.png` extension manually without re-encoding). Second confirm pixel width/height in our Image Resizer (`Resize by Dimensions`), leaving an extra 5% buffer under the maximum allowed KB (for instance, target 47 KB for a 50 KB cap or 190 KB for a 200 KB cap). Third zoom in at 100% preview to confirm clear focus, neutral expression, and zero blurry pixelation before clicking Submit.',
       'Finally, if you are uploading a batch of documents—such as Aadhaar, marksheets, caste certificate, and passport photo together—process them all in one session using Bulk Image Compressor and download a single organized ZIP archive. Keeping both a crisp 50 KB photo and a 15 KB signature ready in JPG saves last-minute server timeout frustration on exam deadline days when government portals slow down under heavy traffic.',
     ].join('\n\n'),
-    relatedTools: ['image-compressor', 'image-resizer'],
+    relatedTools: [
+      'tnpsc-photo-signature-resizer',
+      'ssc-photo-resizer',
+      'passport-photo-resizer',
+      '20kb-signature-resizer',
+      'pan-card-photo-resizer',
+    ],
     status: 'published',
     publishedAt: new Date(),
     seo: {
@@ -471,6 +483,70 @@ const starterArticles = [
         'Practical account security checklist covering unique random passwords, memorable passphrases, authenticator 2FA, passkeys, and email defense.',
     },
   },
+  {
+    title: 'TNPSC, SSC & UPSC Photo and Signature Exact Pixel, DPI and KB Rules',
+    slug: 'tnpsc-ssc-upsc-photo-signature-exact-pixel-kb-guide',
+    category: 'Image optimization',
+    excerpt:
+      'Complete reference for TNPSC OTR/Group 1-4, SSC CGL/CHSL/MTS, and UPSC IAS/NDA exact pixel sizes, 10–50 KB limits, white-paper ink signatures, and rejection fixes.',
+    body: [
+      '## Why Govt Exam Portals Strictly Enforce Both Minimum and Maximum KB Limits',
+      'Competitive exam portals such as TNPSC OTR, SSC CGL/CHSL/MTS, UPSC Civil Services, IBPS, and RRB do far more than reject oversized camera pictures. Almost every government application validates three separate checks at once: exact JPG file format, pixel or aspect-ratio bounds (such as 3.5 cm × 4.5 cm or square 400 × 400 px), AND a strict file-size band—rejecting files if they exceed 50 KB OR fall below 20 KB (or below 10 KB for signatures). Understanding how to satisfy both bounds at the same time keeps you from getting stuck hours before a deadline.',
+      '## TNPSC Group 1, 2, 4 and One-Time Registration (OTR) Specs',
+      'For TNPSC applications, candidate photographs typically follow a portrait 3.5 cm × 4.5 cm ratio—around 275 × 355 pixels at 200 DPI—strictly saved in JPG/JPEG format between 20 KB and 50 KB. The candidate face should occupy roughly 70% to 80% of the frame against a plain white or light background with zero caps, tinted sunglasses, or heavy side shadows. Handwritten signatures must use black or dark blue ballpoint ink on crisp white unruled paper, cropped cleanly horizontally around 280 × 120 px and saved in JPG format between 10 KB and 20 KB. Never photograph a signature under yellow tube lighting without boosting paper whiteness, because grey backgrounds lower contrast and risk blurry downscaling.',
+      '## SSC CGL, CHSL, MTS and Constable Photo & Signature Guidelines',
+      'Staff Selection Commission (SSC) portals inspect live or uploaded portrait JPGs closely for clarity, straight eyes, and unobstructed ears. Uploaded portraits use the standard 3.5 cm width by 4.5 cm height format (275 × 355 px preset) with 20 KB minimum and 50 KB maximum file weight, while candidate signatures span roughly 4.0 cm width by 2.0 cm height inside 10 KB to 20 KB JPG. Check your exact latest SSC notification if dates or live webcam capture apply for a particular recruitment cycle, and keep both photo and signature crisp without skewed borders.',
+      '## UPSC Civil Services (IAS), NDA, and CDS Pixel & Aspect Rules',
+      'Unlike TNPSC or SSC, UPSC portals generally insist on square aspect ratios—minimum 350 × 350 px up to 1000 × 1000 px—saved as JPG between 20 KB and 300 KB (using our 400 × 400 px, 20–100 KB UPSC preset puts your photo right inside the cleanest safe zone). Make sure both ears are clearly visible and the filename avoids special characters or spaces if the form validates simple ASCII names like `photo.jpg` and `sign.jpg`.',
+      '## Fixing Common Signature Blur and Minimum-KB Rejections',
+      'A common hidden trap occurs when scanning a thin signature onto bright white paper: standard compressors produce an ultra-small 5 KB or 7 KB JPG file, causing the portal to throw "File must be at least 10 KB". Manually renaming a `.png` file to `.jpg` is equally risky because server-side validators inspect internal JPEG binary headers. Instead, use our dedicated Exam & Passport 1-Click Presets: they first resize cleanly to exact pixel grids, apply bright white-paper ink contrast for signatures, and lock the final genuine JPG strictly inside the required minimum-to-maximum KB range locally inside your browser.',
+    ].join('\n\n'),
+    relatedTools: [
+      'tnpsc-photo-signature-resizer',
+      'ssc-photo-resizer',
+      'upsc-photo-resizer',
+      '20kb-signature-resizer',
+    ],
+    status: 'published',
+    publishedAt: new Date(),
+    seo: {
+      title: 'TNPSC, SSC & UPSC Photo Signature Size Rules (Pixels & KB) | DailyTools Hub',
+      description:
+        'Exact pixel dimensions, cm/mm ratios, DPI, and 10–50 KB JPG limits for TNPSC, SSC CGL/CHSL, and UPSC exams with 1-click resizing.',
+    },
+  },
+  {
+    title: 'Passport, PAN Card & Visa Photo Exact Pixels, mm Dimensions and KB Limits',
+    slug: 'passport-pan-card-visa-photo-pixel-requirements-guide',
+    category: 'Image optimization',
+    excerpt:
+      'Exact 35×45 mm Passport Seva, 213×213 px NSDL/UTIITSL PAN Card, and 600×600 px US Visa DS-160 dimensions, DPI math, background checks, and KB formatting.',
+    body: [
+      '## Understanding Millimeters, Centimeters, DPI and Pixel Math',
+      'Government ID portals frequently publish physical studio sizes—such as `35 mm × 45 mm` for an Indian Passport or `3.5 cm × 2.5 cm` for an NSDL PAN Card—rather than pixels. Converting millimeters cleanly into pixels depends on DPI (Dots Per Inch, where 1 inch = 25.4 mm). At print-grade 300 DPI, 35 mm × 45 mm translates directly into `(35 / 25.4) × 300 = 413 px` wide by `(45 / 25.4) × 300 = 531 px` tall. Knowing this conversion guarantees your uploaded file never gets stretched, squashed, or cropped awkwardly around your forehead and shoulders.',
+      '## India Passport Seva Photo Rules (35 × 45 mm / 413 × 531 px)',
+      'Indian passport and PCC applications follow the standard 35 mm × 45 mm vertical rectangle (`413 × 531 px` @ 300 DPI, or minimum `630 × 810 px` when higher resolution is requested) against a pure plain white background. Your face must face straight toward the camera with a neutral expression, closed mouth, both eyes wide open, and zero eyeglasses glare or studio shadows behind the head. Keeping the final JPG comfortably between 20 KB and 50 KB ensures smooth upload on Passport Seva portals as well as state police and scholarship forms.',
+      '## NSDL & UTIITSL PAN Card Photo & Signature Specifications',
+      'Online PAN Card forms (new applications or corrections via Protean NSDL and UTIITSL) follow distinct rules: NSDL traditionally uses `3.5 cm × 2.5 cm` (`213 × 213 px` square at 300 DPI on UTIITSL / matching studio crops) in 24-bit color JPG under 50 KB (our 15–30 KB preset guarantees easy acceptance), plus a `2 cm × 4.5 cm` signature in black ink on white paper kept under 50 KB–60 KB in JPG format. Scanned supporting documents such as Aadhaar or birth certificates are typically submitted separately in PDF.',
+      '## US Visa DS-160 & International Travel Photo Guidelines',
+      'For United States tourist, student (F1), or work (H1B) visa DS-160 forms, the US Department of State requires a **1:1 exact square portrait** ranging from minimum `600 × 600 px` up to `1200 × 1200 px` in sRGB JPEG format, strictly **240 KB or smaller**, and minimum 20 KB for clear facial detail. Glasses have been prohibited since late 2016 even for medical reasons, and head height from chin bottom to hair crown must span roughly 50% to 69% of total vertical height—meaning you should leave clear white margin above the head when framing your shot.',
+      '## Fast Browser Workflow Without Sharing Private ID Photos Online',
+      'ID photos and signature scans contain sensitive biometric and personal identity data that should not sit on unknown third-party compression servers. Before visiting a studio or rushing through an application portal, crop your smartphone selfie evenly against a well-lit white wall during daylight, select the exact preset in our **Passport Photo Resizer**, **PAN Card Photo Resizer**, or **US Visa DS-160 Resizer**, and verify the 100% zoomed preview locally in your browser before downloading your ready-to-upload JPG. Keeping a clean copy saved alongside your scanned Aadhaar PDF avoids last-minute application timeouts and studio retakes.',
+    ].join('\n\n'),
+    relatedTools: [
+      'passport-photo-resizer',
+      'pan-card-photo-resizer',
+      'us-visa-photo-resizer',
+      'exam-and-passport-photo-resizer',
+    ],
+    status: 'published',
+    publishedAt: new Date(),
+    seo: {
+      title: 'Passport, PAN Card & US Visa Photo Size Guide (Pixels, mm, KB) | DailyTools Hub',
+      description:
+        'Exact 35×45 mm Passport, 213×213 px PAN Card, and 600×600 px US DS-160 Visa pixel, DPI, and KB specs with private local resizing.',
+    },
+  },
 ];
 
 try {
@@ -505,7 +581,7 @@ try {
       { upsert: true, returnDocument: 'after', setDefaultsOnInsert: true },
     );
   }
-  console.log('Seeded 6 categories, 15 tools, and 13 starter articles.');
+  console.log('Seeded 6 categories, 15 tools, and 15 starter articles.');
 } finally {
   await mongoose.disconnect();
 }
