@@ -547,6 +547,102 @@ const starterArticles = [
         'Exact 35×45 mm Passport, 213×213 px PAN Card, and 600×600 px US DS-160 Visa pixel, DPI, and KB specs with private local resizing.',
     },
   },
+  {
+    title: 'Square Feet, Cent, Ground & Acre Land Conversion Guide (India Real Estate Math)',
+    slug: 'sqft-to-cent-ground-acre-conversion-guide',
+    category: 'Conversions & travel',
+    excerpt:
+      'Learn exact Indian plot conversions: 1 Cent = 435.6 sq ft, 1 Ground = 2,400 sq ft, 1 Acre = 100 Cents, and worked examples for Tamil Nadu & South India property deals.',
+    body: [
+      '## Why Indian Real Estate Uses Both Imperial and Regional Land Units',
+      'Property listings across India switch constantly between square feet (sq ft), cents, grounds, acres, square yards (gaj), and square meters (patta / chitta records). While apartment builders quote carpet and super built-up areas in square feet, residential plots across Tamil Nadu, Kerala, Andhra Pradesh, and parts of Karnataka are traditionally bought and sold in cents, grounds, and acres. Checking exact conversion factors prevents costly misunderstandings when verifying patta schedules, EC documents, or price-per-sq-ft quotes.',
+      '## Converting Square Feet to Cent (1 Cent = 435.6 Sq Ft)',
+      'A single cent equals exactly one-hundredth of an acre (`1 acre = 100 cents = 43,560 square feet`), making **1 Cent = 435.6 square feet** (approximately 40.47 square meters). To convert any plot area from square feet into cents, divide by 435.6. For example, a standard 30 × 40 ft urban house plot covers 1,200 sq ft: dividing 1,200 by 435.6 equals 2.755 Cents. Conversely, a 5-cent suburban plot multiplies directly as `5 × 435.6 = 2,178 square feet`. Notice how rounding 435.6 lazily to "435" creates a drift across large layouts—always keep exact decimals until the final agreement summary.',
+      '## Chennai & Tamil Nadu Ground Measurement (1 Ground = 2,400 Sq Ft)',
+      'In Chennai and older Tamil Nadu municipal records, plots are frequently expressed in Grounds. One standard **Ground measures 2,400 square feet** (for instance, a 40 × 60 ft or 60 × 40 ft plot, equal to roughly 222.97 square meters). Dividing 2,400 by 435.6 tells us **1 Ground = 5.5096 Cents** (about 5.51 Cents). Half a ground equals 1,200 sq ft (2.755 Cents), and 1.5 Grounds equals 3,600 sq ft. Having Sq.Ft ↔ Ground and Acre ↔ Cent conversions handy makes comparing older patta deeds against modern developer brochures instant.',
+      '## Comparing Price Per Cent vs Price Per Square Foot Before Signing',
+      'Sellers sometimes quote ₹4,50,000 per cent on one street while a neighboring layout quotes ₹1,100 per square foot. Which plot costs less? Convert the per-cent price into per-square-foot by dividing ₹4,50,000 by 435.6, which equals ₹1,033 per sq ft—saving ₹67 per sq ft (over ₹1,45,000 on a 5-cent plot). Converting every quote into a single uniform unit—sq ft or cents—keeps multi-layout comparisons completely transparent.',
+      '## Instant Verification Workflow Using DailyTools Hub',
+      'Before paying token advance or drafting a sale agreement, cross-check survey numbers across all units—square feet, cents, grounds, acres, square yards, and square meters—using our dedicated **Square Feet to Cent Converter**, **Cent to Square Feet Converter**, **Acre to Cent Converter**, and **Square Feet to Ground Converter**. Bookmarking these converters gives brokers, buyers, and civil engineers fast exact measurements on site visits.',
+    ].join('\n\n'),
+    relatedTools: [
+      'sqft-to-cent-converter',
+      'cent-to-sqft-converter',
+      'acre-to-cent-converter',
+      'sqft-to-ground-converter',
+    ],
+    status: 'published',
+    publishedAt: new Date(),
+    seo: {
+      title: 'Square Feet, Cent, Ground & Acre Land Conversion Guide | DailyTools Hub',
+      description:
+        'Exact Indian property conversion guide: 1 Cent = 435.6 sq ft, 1 Ground = 2,400 sq ft, 1 Acre = 100 Cents with price-per-sqft checks.',
+    },
+  },
+  {
+    title: 'How to Create Free UPI Payment QR (GPay, PhonePe, Paytm) & WhatsApp Store QR',
+    slug: 'upi-payment-whatsapp-qr-code-business-guide',
+    category: 'Design & sharing',
+    excerpt:
+      'Generate custom GPay, PhonePe & Paytm UPI payment QR codes with optional fixed rupee amounts and logos, plus click-to-chat WhatsApp business QRs for shops.',
+    body: [
+      '## Why Shops, Freelancers, and Clinics Need Custom UPI & WhatsApp QRs',
+      'Printed counter QR standees and digital invoice QRs let customers pay or message you in under five seconds without typing long phone numbers or bank details. Creating your own high-resolution **UPI Payment QR** or **WhatsApp Chat QR** directly gives you complete control over fixed vs flexible payment amounts, crisp vector SVG printing for large banners, and optional center logo branding—with zero monthly subscription fees.',
+      '## How Standard India UPI QR Codes (`upi://pay`) Work Across Apps',
+      'Every major Indian payment app—Google Pay, PhonePe, Paytm, BHIM, Amazon Pay, and bank apps—recognizes NPCI’s unified `upi://pay` URI format. Simply entering your UPI ID (`pa`), payee/shop name (`pn`), and optional amount (`am`) builds a universal scannable QR code. Leave the **Amount** field blank for open counter standees where shoppers enter any bill total themselves; fill in an exact amount (such as ₹499 consultation fee or ₹250 booking advance) when embedding QRs inside PDF invoices, event posters, or coaching fee receipts so customers cannot mistype the figure.',
+      '## Boosting Inquiries With Click-to-Chat WhatsApp QR Codes (`wa.me`)',
+      'Instead of forcing potential buyers to save your mobile number into their phonebook just to ask a price on WhatsApp, a **WhatsApp QR code** opens the chat screen immediately upon scanning. Adding a clean pre-filled greeting—like *"Hi, I scanned your catalog QR and want details"*—makes it effortless for customers on flyers, product packaging boxes, hotel room menus, and YouTube videos to message your sales desk right away.',
+      '## Adding Your Store Logo and Avoiding Scan Failures on Counter Standees',
+      'When branding a payment or WhatsApp QR with your shop logo, always select **High (H — 30%)** error correction (our generator upgrades to H automatically when a logo is uploaded), keep dark foreground modules against a pure bright white background, and preserve a margin quiet zone of at least 2 to 4 modules around the edges. Export SVG or 1024 px PNG before printing acrylic table tents, visiting cards, or laminated shop stickers.',
+      '## Security Tips Before Printing Any Payment QR',
+      'Before printing 50 copies for shop counters or receipts, test-scan your generated QR with at least two separate apps (such as Google Pay and PhonePe) to confirm the exact verified payee name matches your account on the confirmation screen. Because our **UPI QR Code Generator** and **WhatsApp QR Code Generator** run 100% locally in your browser, your UPI ID, customer numbers, and logos never travel across external third-party servers.',
+    ].join('\n\n'),
+    relatedTools: [
+      'upi-qr-code-generator',
+      'whatsapp-qr-code-generator',
+      'qr-code-generator',
+      'contact-qr-code-generator',
+    ],
+    status: 'published',
+    publishedAt: new Date(),
+    seo: {
+      title: 'Free UPI Payment QR (GPay/PhonePe) & WhatsApp QR Guide | DailyTools Hub',
+      description:
+        'Create custom GPay, PhonePe, Paytm UPI payment QRs with fixed amounts and center logos plus WhatsApp click-to-chat store QR codes.',
+    },
+  },
+  {
+    title: 'Gold & Jewellery 3% GST Explained: Making Charges, Wastage & Hallmarking Bill Check',
+    slug: 'gold-jewellery-gst-making-charges-guide',
+    category: 'Business & tax',
+    excerpt:
+      'Learn how jewellery stores calculate 3% GST (1.5% CGST + 1.5% SGST) on 22K gold value plus making/wastage charges, old gold exchange rules, and bill verification.',
+    body: [
+      '## How Gold & Jewellery 3% GST Is Structured in India',
+      'Unlike everyday services billed at 18% GST, gold bullion, coins, bars, and gold or silver jewellery in India fall under a special **3% GST slab**. On intra-state retail purchases inside your own state, the 3% tax splits evenly into **1.5% CGST + 1.5% SGST** on your invoice; on interstate shipping across state borders, it appears as **3% IGST**. Knowing exact 3% GST math lets you double-check wedding and festival jewellery bills in seconds.',
+      '## Does 3% GST Apply on Making Charges and Wastage (VA)?',
+      'A common buyer question is whether making charges attract 5% GST or 3% GST. When buying finished jewellery from a showroom (where gold plus crafting craftsmanship are sold together as a composite supply), the entire bill—**Gold Weight × Today Rate + Making Charges / Value Addition (Wastage)**—is taxed uniformly at **3% GST**. Only standalone job-work services (if you hand over your own old gold bar exclusively for crafting without buying new metal) carry a separate job-work GST rate.',
+      '## Worked Jewellery Invoice Example (10 Grams 22K Gold)',
+      'Suppose 10 grams of 22K hallmarked gold is quoted at ₹7,200 per gram (`₹72,000` gold value), plus 12% making charges (`₹8,640`). First add metal value plus making charges (`₹72,000 + ₹8,640 = ₹80,640` total taxable value). Next apply 3% GST (`₹80,640 × 0.03 = ₹2,419.20`), split equally as ₹1,209.60 CGST (1.5%) and ₹1,209.60 SGST (1.5%). Your verified final payable bill equals **₹83,059.20**. Notice that 3% applies AFTER adding making charges, not before.',
+      '## Reverse-Checking All-Inclusive Coin & Bar Quotes',
+      'Online bullion sellers or festive offers often display round all-inclusive prices such as `₹15,450` or `₹25,750`. To find the true pre-tax metal value inside a 3%-inclusive price, apply reverse GST division: divide by `1.03`. For ₹15,450 including 3% GST, `₹15,450 / 1.03 = ₹15,000` taxable value plus ₹450 total GST (`₹225 CGST + ₹225 SGST`). Never subtract 3% directly from the gross total.',
+      '## Quick Showroom Verification Checklist Using DailyTools Hub',
+      'Before clearing payment at any jewellery counter, check four lines on the estimate slip: exact HUID hallmarking and net gold weight (subtracting stone weight where applicable), making/wastage percentage, pre-tax subtotal, and **3% GST (`1.5% CGST + 1.5% SGST`)**. Open our **Gold 3% GST Calculator** or **Reverse GST** mode right on your phone at the billing counter to verify every rupee transparently.',
+    ].join('\n\n'),
+    relatedTools: [
+      'gold-gst-calculator',
+      'gst-calculator',
+      'reverse-gst-calculator',
+      'discount-calculator',
+    ],
+    status: 'published',
+    publishedAt: new Date(),
+    seo: {
+      title: 'Gold & Jewellery 3% GST Bill & Making Charges Guide | DailyTools Hub',
+      description:
+        'Verify gold showroom bills easily: understand 3% GST (1.5% CGST + 1.5% SGST) on 22K gold value, making charges, wastage, and reverse GST.',
+    },
+  },
 ];
 
 try {
@@ -581,7 +677,7 @@ try {
       { upsert: true, returnDocument: 'after', setDefaultsOnInsert: true },
     );
   }
-  console.log('Seeded 6 categories, 15 tools, and 15 starter articles.');
+  console.log('Seeded 6 categories, 15 tools, and 18 starter articles.');
 } finally {
   await mongoose.disconnect();
 }
