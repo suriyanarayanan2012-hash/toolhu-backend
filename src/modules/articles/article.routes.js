@@ -8,7 +8,7 @@ router.get('/', async (req, res, next) => {
     const filter = { status: 'published' };
     const [items, total] = await Promise.all([
       Article.find(filter)
-        .select('title slug excerpt seo publishedAt')
+        .select('title slug category excerpt seo publishedAt')
         .sort({ publishedAt: -1 })
         .skip((page - 1) * limit)
         .limit(limit)

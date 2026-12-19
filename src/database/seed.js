@@ -331,6 +331,146 @@ const starterArticles = [
         'Prevent rounding errors, bank spread surprises, and metric-imperial mixups with practical conversion rules.',
     },
   },
+  {
+    title: 'How to Resize & Compress Photos to 20KB, 50KB, or 100KB for Govt Exams & Passports',
+    slug: 'govt-exam-passport-photo-resize-kb-guide',
+    category: 'Image optimization',
+    excerpt:
+      'Step-by-step dimensions, DPI, and KB size checklist for TNPSC, UPSC, SSC, Passport, PAN card, and visa portal uploads without blurry rejection.',
+    body: [
+      '## Why Online Exam and Passport Portals Reject Valid Photos',
+      'Applying for government exams such as TNPSC, UPSC, SSC, IBPS, or submitting passport, visa, PAN card, and driving license forms often stalls at one frustrating step: the photo or signature upload rejects your smartphone file. Phone cameras capture 3 MB to 8 MB images at 4000 × 3000 pixels, whereas application portals enforce strict limits—frequently 20 KB to 50 KB for passport photos and 10 KB to 20 KB for scanned signatures.',
+      '## Common Photo & Signature Size Standards in India & Abroad',
+      'Before resizing, always read the exact pixel and KB notification on your application PDF. Most Indian competitive exam portals specify JPG/JPEG format only, roughly 3.5 cm × 4.5 cm (about 200 × 230 px or 275 × 355 px at 200 DPI) for headshots, and 140 × 60 px or 3.5 cm × 1.5 cm for handwritten signatures on clean white paper. Passport Seva and international visa forms (such as US DS-160 600 × 600 px square photos) prioritize square or vertical aspect ratios with plain white or light backgrounds and zero shadows behind the ears.',
+      '## Why Shrinking Pixel Dimensions First Beats Heavy Compression',
+      'If you leave an image at 4000 pixels wide and force a compressor down to 40 KB, severe JPG blocking artifacts turn facial features and inked signatures muddy. Instead, resize dimensions first (for example, 400 × 500 px or the exact portal width and height) while keeping the aspect ratio locked, and then run Target File Size compression set to 45 KB (just below a 50 KB limit) or 90 KB (just below 100 KB). Smaller pixel grids require dramatically fewer bits per pixel, keeping eyes, glasses, and pen strokes crisp even under 30 KB.',
+      '## Fixing Signature Contrast and Scanning Lighting Mistakes',
+      'Signatures photographed on warm indoor lighting often come out gray or slightly skewed. Always write on bright unruled white paper using black or dark blue ballpoint ink, crop tightly around the signature leaving minimal empty border, and convert PNG screenshots to JPG before compressing. PNG retains lossless pixel data and rarely fits inside 15 KB–20 KB limits, whereas JPG drops excess background data smoothly while keeping ink legible.',
+      '## Step-by-Step Verification Checklist Before Final Upload',
+      'First verify the file extension (`.jpg` vs `.jpeg`—never rename a `.png` extension manually without re-encoding). Second confirm pixel width/height in our Image Resizer (`Resize by Dimensions`), leaving an extra 5% buffer under the maximum allowed KB (for instance, target 47 KB for a 50 KB cap or 190 KB for a 200 KB cap). Third zoom in at 100% preview to confirm clear focus, neutral expression, and zero blurry pixelation before clicking Submit.',
+      'Finally, if you are uploading a batch of documents—such as Aadhaar, marksheets, caste certificate, and passport photo together—process them all in one session using Bulk Image Compressor and download a single organized ZIP archive. Keeping both a crisp 50 KB photo and a 15 KB signature ready in JPG saves last-minute server timeout frustration on exam deadline days when government portals slow down under heavy traffic.',
+    ].join('\n\n'),
+    relatedTools: ['image-compressor', 'image-resizer'],
+    status: 'published',
+    publishedAt: new Date(),
+    seo: {
+      title: 'Resize & Compress Photo to 20KB, 50KB, 100KB Guide | DailyTools Hub',
+      description:
+        'Hit exact TNPSC, UPSC, SSC, Passport, and PAN upload limits in KB and pixels cleanly without blurry distortion.',
+    },
+  },
+  {
+    title: 'Home Loan Balance Transfer & Prepayment Guide: Save Lakhs in Interest',
+    slug: 'home-loan-balance-transfer-and-prepayment-savings',
+    category: 'Personal finance',
+    excerpt:
+      'Compare switching from 11% to 9% interest vs making extra annual prepayments, factor in processing fees, and slash years off your home or personal loan.',
+    body: [
+      '## Why Small Interest Rate Differences Compound Into Huge Amounts',
+      'Most borrowers compare EMIs monthly and overlook how small rate gaps multiply over 10 to 20 years. On a ₹40,00,000 home loan for 20 years, paying 10.5% instead of 8.8% adds nearly ₹4,400 every month—which totals more than ₹10,50,000 in extra interest over the full loan lifecycle. Understanding when to refinance through a Balance Transfer and when to shrink principal via Prepayment puts lakhs of rupees back in your pocket.',
+      '## How a Loan Balance Transfer Works (And When It Pays Off)',
+      'A balance transfer moves your remaining principal from an existing lender charging a higher rate (for example, 11%) to a new bank offering a lower rate (say 8.75% or 9%). However, lenders charge processing fees (typically 0.5% to 1% plus GST), legal valuation fees, and stamp duty in some states. As a rule of thumb, balance transfers deliver maximum savings during the first half of your tenure when remaining principal is high and the interest spread is at least 0.75% to 1% after subtracting switching costs.',
+      '## Power of Annual Lump-Sum Prepayments vs Extra Monthly EMI',
+      'Unlike regular EMIs—where early payments go mostly toward interest—every rupee paid as a direct prepayment goes 100% toward reducing principal. On a ₹25,00,000 loan at 9% for 15 years, making a single ₹1,00,000 prepayment in year two saves multiple times that amount in compounded future interest and cuts well over a full year of EMIs. Even if you cannot spare large lump sums, paying ₹2,000 to ₹5,000 extra each month or adding one extra EMI per year using annual bonuses produces dramatic tenure compression.',
+      '## Reduce Tenure vs Reduce EMI After Prepayment: Which Is Smarter?',
+      'Banks usually ask whether you want your prepayment to lower future monthly EMIs or keep your monthly EMI unchanged and shorten remaining tenure. Keeping the same EMI and reducing tenure always saves far more total interest because your principal clears months or years earlier. Only choose EMI reduction if tight monthly cash flow forces immediate relief.',
+      '## How to Run Your Exact Numbers Before Negotiating With Banks',
+      'Always gather three numbers from your current loan statement: exact outstanding principal, remaining months left, and existing interest rate. Open the DailyTools Hub Balance Transfer Calculator to compare existing vs new rate savings net of fees, then test the Prepayment Calculator and EMI with Extra Payment modes to see how combining a lower rate with modest extra payments can turn a 20-year debt into an 11-year payoff.',
+      'Consider a real worked example: suppose you still owe ₹20,00,000 for 12 years at 11.2% interest, paying ₹26,800 per month. Switching via balance transfer to a 9.0% lender (even after ₹15,000 processing fee) drops the monthly EMI by over ₹2,400—saving roughly ₹3,30,000 net interest across remaining years. Even better, keeping your old ₹26,800 EMI at the new 9.0% rate clears the entire ₹20,00,000 principal nearly two full years ahead of schedule without straining your monthly budget.',
+    ].join('\n\n'),
+    relatedTools: ['emi-calculator', 'percentage-calculator'],
+    status: 'published',
+    publishedAt: new Date(),
+    seo: {
+      title: 'Home Loan Balance Transfer & Prepayment Savings Guide | DailyTools Hub',
+      description:
+        'Calculate exact interest saved from loan balance transfers, processing fees, lump-sum prepayments, and extra monthly EMIs.',
+    },
+  },
+  {
+    title: 'Live Currency Exchange Rates vs Bank Markup: How to Avoid Hidden Fees',
+    slug: 'usd-to-inr-exchange-rate-bank-markup-guide',
+    category: 'Conversions & travel',
+    excerpt:
+      'Learn why your bank gives less than the Google rate on USD, EUR, GBP, and AED transfers, how forex markups work, and how freelancers save 3–5% per payout.',
+    body: [
+      '## Why You Never Receive the Exact Google Exchange Rate at Banks',
+      'If you search USD to INR online and see 84.50, then open your bank app to convert a freelance invoice or international wire and receive only 81.80, the missing ₹2.70 per dollar is not a glitch—it is the bank’s foreign exchange spread (markup). Search engines and financial data APIs display the interbank mid-market rate, which sits halfway between global institutional buy and sell prices.',
+      '## Breaking Down Hidden Markups on Wires, Cards, and Freelance Payouts',
+      'Traditional banks, credit cards, and airport currency booths make profit in two places: a visible fixed transfer fee (often \$10 to \$35 or ₹500 to ₹1,500) plus GST on currency conversion, AND an invisible 2.5% to 5% rate markup baked quietly into the exchange rate itself. On a \$5,000 freelance project or international tuition transfer, a 3.5% hidden spread costs roughly ₹14,500+ on a single transaction—far more than any advertised transfer fee.',
+      '## Avoiding Dynamic Currency Conversion (DCC) While Traveling',
+      'When swiping an Indian credit card abroad or paying at an overseas online checkout, payment terminals frequently ask: "Pay in USD/EUR or Pay in INR?" Always choose the local foreign currency (USD, EUR, GBP, AED), never INR. Selecting INR triggers Dynamic Currency Conversion, letting the merchant’s processor invent an unfavorable exchange rate carrying 4% to 8% extra markup on top of card charges.',
+      '## Tracking Multi-Currency Quotes and Historical Invoice Dates',
+      'Remote workers, importers, and travelers managing multiple currencies should compare live cross-rates regularly and keep custom rate spreadsheets honest. For tax filings and client bookkeeping, invoices must often be recorded using the exchange rate on the settlement or invoice date rather than today’s rate. Checking historical date rates and testing your bank’s quoted rate side by side in a Rate Calculator immediately exposes the real markup percentage.',
+      '## Practical Checklist to Keep More of Every International Payment',
+      'First check today’s baseline mid-market benchmark using our Currency Converter before initiating a wire or card purchase. Second plug your bank or platform’s offered quote into Custom Rate mode alongside mid-market value to calculate exact spread cost in rupees or dollars. Third compare dedicated multi-currency fintech accounts, zero-forex travel cards, or low-spread wire providers that charge transparent percentage fees close to true interbank rates.',
+      'Here is a concrete comparison for a \$2,000 SaaS payout or family remittance to India when mid-market USD/INR is ₹84.50. At mid-market value, \$2,000 equals ₹1,69,000. A traditional bank quoting ₹81.70 plus a ₹1,000 wire fee leaves only ₹1,62,400—meaning you quietly lose ₹6,600 (nearly 3.9%). Checking your transfer quote in Multi-Currency mode and switching to a transparent low-spread transfer service recovering even ₹4,500 per invoice saves more than ₹54,000 over twelve monthly payouts.',
+    ].join('\n\n'),
+    relatedTools: ['currency-converter', 'percentage-calculator'],
+    status: 'published',
+    publishedAt: new Date(),
+    seo: {
+      title: 'Live Exchange Rates vs Bank Markup Guide | DailyTools Hub',
+      description:
+        'Spot hidden 3–5% forex markups on USD, EUR, GBP, and AED transfers, avoid Dynamic Currency Conversion, and compare bank rates.',
+    },
+  },
+  {
+    title: 'CGST, SGST, IGST & Reverse GST Guide for Freelancers and Small Businesses',
+    slug: 'cgst-sgst-igst-reverse-gst-invoice-guide',
+    category: 'Business & tax',
+    excerpt:
+      'Learn when to charge CGST+SGST vs IGST, how to reverse-extract GST from all-inclusive pricing, apply discounts properly, and verify monthly return totals.',
+    body: [
+      '## Understanding Intra-State (CGST + SGST) vs Inter-State (IGST) Billing',
+      'Every GST-registered freelancer, agency, shopkeeper, and SaaS consultant must show the right tax split on customer invoices so buyers can claim Input Tax Credit (ITC) without return mismatches. When both your registered business address and your customer’s Place of Supply sit inside the same state, divide the total GST rate equally into Central GST (CGST) and State GST (SGST)—for example, an 18% service splits into 9% CGST + 9% SGST. When your client is located in another state or Union Territory, charge the full 18% on a single line as Integrated GST (IGST).',
+      '## Export of Services and Zero-Rated Invoices',
+      'Freelancers billing foreign clients outside India under a Letter of Undertaking (LUT) generally qualify as zero-rated export of services, allowing 0% GST billing provided foreign inward remittance arrives cleanly and proper LUT references appear on the invoice. Always confirm HSN/SAC classification codes and GST thresholds with a qualified chartered accountant before issuing tax invoices.',
+      '## Extracting Taxable Base Value From All-Inclusive Quotes (Reverse GST)',
+      'Retailers, coaches, and D2C sellers often quote round all-inclusive MRP prices such as ₹999, ₹1,499, or ₹5,900. Never multiply an inclusive price by 18% directly when filing accounting entries; that calculates tax on top of tax. Instead, divide the gross total by (1 + rate/100): at 18% GST, ₹5,900 / 1.18 = ₹5,000 taxable base value, leaving ₹900 total GST (₹450 CGST + ₹450 SGST, or ₹900 IGST). At 5% GST, divide by 1.05; at 12%, divide by 1.12.',
+      '## Should Trade Discounts Come Before or After Adding GST?',
+      'Always apply agreed invoice discounts directly on the base taxable price BEFORE calculating GST. Suppose a ₹10,000 web package receives a 10% client discount: the discounted taxable value becomes ₹9,000, and 18% GST applies to ₹9,000 (₹1,620 tax), giving a ₹10,620 final invoice. Applying discounts after tax creates messy reconciliation entries in GSTR-1.',
+      '## Monthly Bookkeeping Checklist Using DailyTools Hub',
+      'Keep invoice preparation quick and error-free by running our GST Inclusive, GST Exclusive, and Reverse GST modes whenever creating estimates or checking vendor bills. Pair them with the Discount Calculator for pre-tax promotional quotes so taxable amounts, CGST/SGST splits, and rounded totals stay accurate down to the last rupee.',
+      'Another practical habit for small businesses and agencies is keeping a clear summary line at the bottom of every invoice showing Total Taxable Value, CGST/SGST or IGST breakdown separately, and Grand Total Rounded in rupees. Suppose an interior consultant inside Karnataka bills a Bengaluru client ₹45,000 exclusive of 18% GST: the invoice lists ₹45,000 taxable service value, ₹4,050 CGST (9%), ₹4,050 SGST (9%), and ₹53,100 grand total. Separating these clearly accelerates client accounting approvals, speeds up B2B payments, and simplifies quarterly GSTR-3B reconciliation with zero formula disputes.',
+    ].join('\n\n'),
+    relatedTools: ['gst-calculator', 'discount-calculator'],
+    status: 'published',
+    publishedAt: new Date(),
+    seo: {
+      title: 'CGST, SGST, IGST & Reverse GST Invoice Guide | DailyTools Hub',
+      description:
+        'Complete GST billing guide for freelancers and SMBs covering CGST/SGST vs IGST splits, reverse GST extraction, and pre-tax discounts.',
+    },
+  },
+  {
+    title: '2FA, Passkeys, and Strong Passphrases: Complete Account Security Checklist',
+    slug: 'two-factor-auth-and-passphrase-security-guide',
+    category: 'Security & privacy',
+    excerpt:
+      'Protect your email, banking, domain registrar, and social accounts using unique high-entropy passwords, Diceware passphrases, authenticator 2FA, and passkeys.',
+    body: [
+      '## Why Most Account Takeovers Happen Without Hacking Malware',
+      'Almost every account compromise starts with credential stuffing—attackers buying leaked email-and-password lists from minor breached websites and testing those exact credentials automatically against high-value targets like Gmail, banking portals, domain registrars, and UPI/payment apps. Even if your password contains symbols and numbers, reusing it across two websites leaves every account vulnerable the moment one smaller site suffers a leak.',
+      '## When to Use 16-Character Random Passwords vs Word Passphrases',
+      'Use two distinct password strategies so security stays effortless. First, for accounts saved inside a password manager, generate 16-to-20-character random strings mixing uppercase letters, lowercase letters, numbers, and symbols using Strong Password mode. Second, for credentials you must actually type by hand—your laptop login, phone recovery key, Wi-Fi router, or password-manager master key—pick a 4-to-5-word random passphrase like "Cedar-Marble-Rocket-48-Mint". Length beats tricky symbol substitutions every time.',
+      '## Upgrading From SMS OTP to Authenticator Apps & Passkeys',
+      'SMS one-time codes are much better than nothing, yet remain vulnerable to SIM-swap fraud and roaming delays abroad. Wherever supported, enable time-based One-Time Passwords (TOTP) using an authenticator app (like Google Authenticator, Authy, or Ente Auth) or FIDO2 Passkeys backed by device biometrics (Face ID, fingerprint, or Windows Hello). Store printed or encrypted backup recovery codes safely offline in case your phone is lost.',
+      '## Securing Your Primary Email and Phone Number First',
+      'Your primary email inbox and mobile SIM act as the master keys to almost every online financial account through "Forgot Password" links. Protect your main email with a dedicated unique password never typed anywhere else, turn on hardware or app-based 2FA, add a SIM PIN / carrier port-out lock if available, and review active logged-in devices quarterly.',
+      '## Quick 10-Minute Security Audit Checklist',
+      'Open the DailyTools Hub Password Generator in your browser (all passwords generate locally via cryptographic randomness and never touch any server). Generate fresh unique credentials for your top five accounts—email, banking, cloud console, domain registrar, and primary social login—enable authenticator 2FA on each, and export bulk temporary credentials cleanly whenever onboarding teammates or test environments.',
+      'Wait before skipping low-priority accounts: hackers frequently break into forgotten forums, shopping stores, or old newsletter accounts first, harvest security questions and phone numbers, and pivot toward banking or email recovery flows. Even if a site offers no 2FA option at all, giving it a unique 16-character random password ensures a breach on that site remains completely isolated. Pair strong unique passwords, app-based 2FA or hardware passkeys, and cautious recovery settings so your digital identity and financial portals stay resilient against automated attacks year-round.',
+    ].join('\n\n'),
+    relatedTools: ['password-generator', 'word-counter'],
+    status: 'published',
+    publishedAt: new Date(),
+    seo: {
+      title: '2FA, Passkeys & Strong Passphrase Security Guide | DailyTools Hub',
+      description:
+        'Practical account security checklist covering unique random passwords, memorable passphrases, authenticator 2FA, passkeys, and email defense.',
+    },
+  },
 ];
 
 try {
@@ -365,7 +505,7 @@ try {
       { upsert: true, returnDocument: 'after', setDefaultsOnInsert: true },
     );
   }
-  console.log('Seeded 6 categories, 15 tools, and 8 starter articles.');
+  console.log('Seeded 6 categories, 15 tools, and 13 starter articles.');
 } finally {
   await mongoose.disconnect();
 }
